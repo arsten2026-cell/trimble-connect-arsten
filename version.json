@@ -1,8 +1,8 @@
 {
   "panel": "arsten",
   "repo": "arsten2026-cell/trimble-connect-arsten",
-  "id": "18a527e212",
-  "built": "2026-11-19T20:20:59.648Z",
+  "id": "514b0a6d21",
+  "built": "2026-12-08T21:18:17.698Z",
   "files": {
     "app.js": "783641b374",
     "arsten-perf.js": "21f7454938",
@@ -11,10 +11,10 @@
     "home.js": "fa94f212dc",
     "stages.js": "883af11c59",
     "stages.svg": "34f7153922",
-    "psetapi.js": "d4dfd5ed57",
+    "psetapi.js": "2d543cc452",
     "arsten-access.js": "fad565fcbe",
     "manifest.json": "044efccbc5",
     "icon.svg": "71a00ff0aa",
-    "index.html": "a3b17ec723"
+    "index.html": "3b96e4cc2c"
   }
 }
